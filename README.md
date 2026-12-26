@@ -1,6 +1,6 @@
 # Two Clocks: cool while learning, or cool while remembering
 
-EDIT: Woo. Claude went a bit far. Perhaps a good idea to not do animal tests based on AI work as of now. 
+EDIT: Wow. Claude went a bit far. Perhaps a good idea to not do animal tests based on AI work as of now. 
 
 ### A proposed experiment to tell whether a brain area stores *time* or only *order*: songbird HVC against the rat hippocampus
 
