@@ -1,5 +1,7 @@
 # Two Clocks
 
+EDIT: Wow. Claude went a bit far. Perhaps a good idea to not do animal tests based on AI work as of now.
+
 ### A hypothesis about what memory keeps: the intervals between events, their order, or both
 
 **Antti Luode (PerceptionLab, Helsinki) with Claude (Opus 5.5), 26 December 2026.**
