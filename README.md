@@ -107,6 +107,9 @@ The law in Section 2 was measured, before this proposal was written, in systems 
 
 These show that the law is easy to produce and that the test separates the regimes in systems where we know the answer. They say nothing about which regime a real hippocampus is in.
 
+### A first check on human data: [SpindleTemperature](https://github.com/anttiluode/SpindleTemperature)
+EEG can only reach the "cool during replay" side of the table: a rhythm's speed is read while it runs. We asked whether sleep spindles run faster when the body is warmer, in 8 public Sleep-EDF nights with rectal temperature, with the predictions written first. An apparent effect (+4.1% per °C, 8 of 8 nights) mostly disappeared once the mix of slow and fast spindles and a curved time-of-night trend were controlled. Because temperature itself follows the night's curve, ordinary nights can't separate temperature from circadian phase (as Dijk showed in 1999). The test of this proposal still needs the animal experiment above.
+
 ## 7. What is not new
 
 - Storing time by selecting delays that arrive on time is old: for example, Izhikevich's polychronous groups (Neural Computation 2006) and earlier delay-learning work.
