@@ -107,6 +107,20 @@ The law in Section 2 was measured, before this proposal was written, in systems 
 
 These show that the law is easy to produce and that the test separates the regimes in systems where we know the answer. They say nothing about which regime a real hippocampus is in.
 
+## 6b. Further predictions (added 26 Dec 2026, after the day's work)
+
+**A rule behind the 2 × 2 table: speed is only recorded where an outside clock meets an inside one.** Within one clock, everything is held as ratios, and a uniform change of speed is invisible. A temperature change leaves a lasting trace only where a signal timed by something else (the world, or another tissue) is written into the clock. Tutoring is such a boundary: the tutor's song is timed by the world.
+
+**Prediction 1: cool HVC only while the juvenile practises.** Two outcomes, and each says where the template's clock is:
+- **No lasting change in adult tempo:** the template the bird compares its singing against is read out by the same cooled HVC chain, so production and template slow together and the error signal doesn't change. This is what Bahle, Fiete and Fee's own model implies (an auditory negative image timed by HVC's sequence).
+- **The adult song comes out compressed, as after cold tutoring:** the template is timed by a structure that wasn't cooled, so a cold bird sings slow against a warm template, hears "too slow" and corrects. Where the template lives is not settled.
+
+One cooling manipulation therefore locates the template's clock. Practice also passes through the world (sound out, hearing back) with motor and auditory latencies that aren't cooled, so a small mixed-clock term should be expected even in the first outcome. (Sharpened by the second Claude session working on [CoolingProbe](https://github.com/anttiluode/CoolingProbe).)
+
+**Prediction 2: replay at night runs slow.** The bird paper held HVC at 41 °C by day and 37 °C at night, following chronic measurements. At −2.88% per °C, a delay code replayed in sleep would run about 11% slower than daytime song. Zebra finch song tempo already shows a circadian pattern (Glaze & Troyer 2012, [doi:10.1371/journal.pone.0037616](https://doi.org/10.1371/journal.pone.0037616)); whether it tracks HVC temperature is worth checking before anything else. Brains that write in one thermal state and read in another (the hippocampus writes awake and replays in sleep) would do better with codes that ignore temperature, such as phase codes. Phase coupling between areas cancels a drift only if the areas drift at the same rate, so the testable version is whether areas with different temperature sensitivity lose their phase relation when the brain cools.
+
+**A methodological rule: a partial effect usually means a mixture, not half a clock.** Every partial scaling we met turned out to be a full clock combined with a part that doesn't scale: a fixed latency within each hop (round 7), lattice rounding (Return2Deerskin), a slow/fast spindle mix ([SpindleTemperature](https://github.com/anttiluode/SpindleTemperature)), and a recency bump on a fixed floor inside each attention head (CoolingProbe part 5). Look at how the whole distribution moves, not just its mean. A uniform shift is a real partial clock; a reweighting is a mixture.
+
 ### A first check on human data: [SpindleTemperature](https://github.com/anttiluode/SpindleTemperature)
 EEG can only reach the "cool during replay" side of the table: a rhythm's speed is read while it runs. We asked whether sleep spindles run faster when the body is warmer, in 8 public Sleep-EDF nights with rectal temperature, with the predictions written first. An apparent effect (+4.1% per °C, 8 of 8 nights) mostly disappeared once the mix of slow and fast spindles and a curved time-of-night trend were controlled. Because temperature itself follows the night's curve, ordinary nights can't separate temperature from circadian phase (as Dijk showed in 1999). The test of this proposal still needs the animal experiment above.
 
